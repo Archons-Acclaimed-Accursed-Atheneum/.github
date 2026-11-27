@@ -3,7 +3,8 @@
 ![Ultra Rosa](https://github.com/user-attachments/assets/4b8456a7-fbb6-4e66-8efb-7f1349788599)
 
 > And yet still you wanted more
-
+> Fellas my creative work is like quantum superposition
+> until observed its both, then its the one you don't expect
 ---
 
 ## 🎮 Modpacks
